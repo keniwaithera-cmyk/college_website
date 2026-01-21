@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College home page</title>
+</head>
+<style> img{
+    width: 350px;
+    margin: auto;
+    display: block;
+    border-radius: 10px;}
+a{
+    background-color: white;
+    text-decoration: none;
+    padding: 10px;
+
+}
+
+
+</style>
+
+<body>
+<h1>Kenyatta University website</h1>
+<h2>Department of health</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ex fuga itaque neque nobis officiis recusandae. Assumenda blanditiis cumque distinctio earum eius et eveniet expedita ipsum laudantium mollitia, nemo, provident, quas qui. Aliquam asperiores aspernatur culpa, dolorum eaque eos expedita fugiat, laborum natus non pariatur quibusdam repellendus, veritatis voluptatem voluptates? Ab, accusantium asperiores fugiat non numquam quasi quis sequi. Aliquid aspernatur aut cum deleniti dicta distinctio, dolor dolores eius error ex inventore libero magnam maiores modi natus necessitatibus neque nisi placeat quae quibusdam repellat repellendus sint soluta tempora vel veniam vitae voluptatem. Alias consequuntur debitis deserunt eum ex ipsa libero perferendis sunt!</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto cum deleniti error, impedit iure molestiae praesentium quas quidem sed similique tempora vitae voluptates! Amet quod tenetur voluptates. Asperiores atque consequatur dolorum fugiat, laboriosam laborum quia rerum! Consequatur cum cumque error et excepturi, expedita facilis fugit illum ipsam ipsum iste maiores, omnis, optio pariatur provident sapiente tenetur. A beatae dolor excepturi maiores molestiae, odio omnis praesentium quibusdam ratione recusandae reprehenderit tenetur, veritatis? Alias corporis, cupiditate debitis dicta dolore eligendi eveniet facere in itaque neque, nesciunt nobis provident quam quas quos ratione reprehenderit saepe, voluptatum! Aliquam aperiam blanditiis consectetur consequatur consequuntur corporis deserunt dicta dolor exercitationem facere fuga labore laudantium necessitatibus nemo nisi, non, officia perferendis praesentium quod ratione recusandae repellendus repudiandae, sapiente tempore tenetur veritatis voluptate voluptates. Cum dolorum mollitia, nulla odio possimus sequi sint! Animi blanditiis commodi debitis eveniet fugit necessitatibus praesentium rerum saepe tempora voluptatum? Adipisci aliquid architecto consequatur deserunt laboriosam omnis sit! Ad aliquam aliquid corporis cum cumque dicta distinctio dolor eligendi error est exercitationem fuga fugiat harum hic iure magni minima necessitatibus nostrum nulla optio possimus, quae quaerat qui quibusdam quos, recusandae rem rerum suscipit velit vero! A accusamus dolorum ea, earum id maxime necessitatibus tempora. Dolore!</p>
+<a href="https://safaricom.com"></a>
+<img src="school-2795163_1920.jpg" alt="Hostel">
+<img src="student-time-678692_1920.jpg" alt="student">
+<a href="https://safaricom.com">To Safaricom </a>
+</body>
+</html>

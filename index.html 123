@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>college home page</title>
+</head>
+<body>
+<h1>Kenyatta University Website</h1>
+<h2>Department of Education</h2>
+<P>This is Ku medical innovation Team  quality is our concern welcome all</P>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam at, blanditiis consectetur consequuntur cumque cupiditate dicta ducimus iusto laudantium minima nobis pariatur perspiciatis quaerat quasi quia sapiente, soluta vel voluptate?</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorem ducimus ex fuga maxime quaerat quibusdam quos reprehenderit sequi! Accusamus ad animi assumenda at aut, consequatur corporis culpa deleniti, earum exercitationem illum iste libero minima minus molestiae nam nobis officiis optio placeat provident quam, quidem reprehenderit saepe sint tenetur unde voluptate voluptatibus. Distinctio doloribus eum harum incidunt, ipsum laudantium nobis soluta. Ab commodi consequuntur dolor in iste natus nemo odit quo sunt ut! Accusantium alias, blanditiis eligendi et in natus officiis, pariatur ratione recusandae repudiandae suscipit vitae voluptates. Ducimus laboriosam laborum natus ve</p>
+<a href="https://emobilis.ac.ke" target="_blank">click YOUTUBE
+</a>
+<a href="https://youtube.COM">click to youtube</a>
+<a href="">To gallary page</a>
+
+<img src="university-2104580_1280.jpg" alt="students">
+<button>HOME</button>
+<button>To safaricom</button>
+<button>To Google</button>
+
+<a href=""><button>safaricom</button></a>
+</html>
