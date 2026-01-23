@@ -1,0 +1,68 @@
+
+   . nav:hover{
+       background-color: blue;
+       color: yellow;
+   }
+   .nav{
+
+       transition: background-color;
+       color: blue;
+       font-size: 40px;
+
+   }
+   .nav a:hover{
+       background-color: blue;
+       color: red;
+   }
+
+
+
+   .nav{
+
+       transition: background-color;
+       color: blue;
+       font-size: 20px;
+       padding: 20px;
+       text-decoration: none;
+border-bottom: none;
+       margin-bottom:100px ;
+
+   }
+   .nav a:hover{
+       background-color: blue;
+       color: red;
+   }
+
+
+   body{
+     background-image: url("image/university-2104580_1280.jpg") ;
+       background-repeat: no-repeat;
+       background-size: cover;
+   }
+   .getstarted{
+       border-radius: 30px;
+       width: 40%;
+       height: 60px;
+   }
+   .getstarted:hover{
+       background-color: red;
+       color: yellow;
+   }
+.get{
+border-radius: 20px;
+    color: blue;
+    font-size: 20px;
+    background-color: deeppink;
+}
+.get:hover{
+    background-color: blue;
+    color: lightgray;
+}
+h1{
+    font-weight: 40;
+    justify-content: center;
+    text-align: center;
+    height: 30px ;
+    margin-top: 150px;
+    font-size: 100px;
+}
